@@ -10,7 +10,7 @@ try:
 except ImportError:
     from pybtex.bibtex.names import format_name
 
-w_pattern = re.compile('[\W_]+')
+w_pattern = re.compile(r'[\W_]+')
 
 def just_alnum(x):
     return w_pattern.sub('',x)
